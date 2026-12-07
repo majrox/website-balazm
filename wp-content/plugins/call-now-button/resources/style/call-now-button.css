@@ -1639,12 +1639,12 @@ span.cnb_check_email_message {
 }
 
 .iti__flag {
-    background-image: url("https://github.io/wp-content/plugins/call-now-button/resources/images/flags.png") !important;
+    background-image: url("https://majrox.github.io/website-balazm/wp-content/plugins/call-now-button/resources/images/flags.png") !important;
 }
 
 @media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
     .iti__flag {
-        background-image: url("https://github.io/wp-content/plugins/call-now-button/resources/images/flags@2x.png") !important;
+        background-image: url("https://majrox.github.io/website-balazm/wp-content/plugins/call-now-button/resources/images/flags@2x.png") !important;
     }
 }
 
