@@ -1,8 +1,8 @@
 @font-face {
   font-family: 'dotsfont';
-  src: url('/website-balazm/wp-content/plugins/duplicator-pro/installer/dup-installer/assets/fonts/dots/dotsfont.eot');
-  src: url('/website-balazm/wp-content/plugins/duplicator-pro/installer/dup-installer/assets/fonts/dots/dotsfont.eot#iefix') format('embedded-opentype'),
-       url('/website-balazm/wp-content/plugins/duplicator-pro/installer/dup-installer/assets/fonts/dots/dotsfont.woff') format('woff'),
-       url('/website-balazm/wp-content/plugins/duplicator-pro/installer/dup-installer/assets/fonts/dots/dotsfont.ttf') format('truetype'),
-       url('/website-balazm/wp-content/plugins/duplicator-pro/installer/dup-installer/assets/fonts/dots/dotsfont.svg#dotsfontregular') format('svg');
+  src: url('https://majrox.github.io/website-balazm/wp-content/plugins/duplicator-pro/installer/dup-installer/assets/fonts/dots/dotsfont.eot');
+  src: url('https://majrox.github.io/website-balazm/wp-content/plugins/duplicator-pro/installer/dup-installer/assets/fonts/dots/dotsfont.eot#iefix') format('embedded-opentype'),
+       url('https://majrox.github.io/website-balazm/wp-content/plugins/duplicator-pro/installer/dup-installer/assets/fonts/dots/dotsfont.woff') format('woff'),
+       url('https://majrox.github.io/website-balazm/wp-content/plugins/duplicator-pro/installer/dup-installer/assets/fonts/dots/dotsfont.ttf') format('truetype'),
+       url('https://majrox.github.io/website-balazm/wp-content/plugins/duplicator-pro/installer/dup-installer/assets/fonts/dots/dotsfont.svg#dotsfontregular') format('svg');
 }
